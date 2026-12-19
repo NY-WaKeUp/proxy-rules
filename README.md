@@ -8,24 +8,24 @@
 
 ### Karing / sing-box（`.json` Rule Set）
 
-- **jsDelivr 加速（推荐，国内可直连拉取）**：
-  ```text
-  https://testingcf.jsdelivr.net/gh/NY-WaKeUp/proxy-rules@main/sing-box/direct.json
-  ```
-- **GitHub Raw（直连备用）**：
+- **GitHub Raw（推荐，无 CDN 缓存延迟，改完规则秒生效）**：
   ```text
   https://raw.githubusercontent.com/NY-WaKeUp/proxy-rules/main/sing-box/direct.json
+  ```
+- **jsDelivr 镜像（国内无代理冷启动备用，更新后可能有数小时缓存延迟）**：
+  ```text
+  https://testingcf.jsdelivr.net/gh/NY-WaKeUp/proxy-rules@main/sing-box/direct.json
   ```
 
 ### Clash / Mihomo / FlClash（`domain` YAML `rule-provider`）
 
-- **jsDelivr 加速**：
-  ```text
-  https://testingcf.jsdelivr.net/gh/NY-WaKeUp/proxy-rules@main/clash/direct.yaml
-  ```
-- **GitHub Raw**：
+- **GitHub Raw（推荐）**：
   ```text
   https://raw.githubusercontent.com/NY-WaKeUp/proxy-rules/main/clash/direct.yaml
+  ```
+- **jsDelivr 镜像（备用）**：
+  ```text
+  https://testingcf.jsdelivr.net/gh/NY-WaKeUp/proxy-rules@main/clash/direct.yaml
   ```
 
 ## Karing（iOS）配置步骤
