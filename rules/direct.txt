@@ -46,3 +46,33 @@ zijiecdn.com
 bytedance.com
 byteimg.com
 snssdk.com
+
+# Academic publishers & institutional databases (campus IP authentication)
+# Note: arXiv, Google Scholar, OpenReview, Semantic Scholar stay on PROXY
+ieee.org
+acm.org
+sciencedirect.com
+elsevier.com
+sciencedirectassets.com
+els-cdn.com
+springer.com
+springernature.com
+nature.com
+wiley.com
+sagepub.com
+tandfonline.com
+science.org
+sciencemag.org
+oup.com
+cambridge.org
+iop.org
+aps.org
+acs.org
+webofscience.com
+clarivate.com
+scopus.com
+engineeringvillage.com
+cnki.net
+wanfangdata.com.cn
+cqvip.com
+
