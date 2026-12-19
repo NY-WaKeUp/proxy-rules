@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "edu.cn",
+        "coremail.cn",
+        "icoremail.net",
+        "163.com",
+        "126.com",
+        "yeah.net",
+        "qq.com",
+        "icloud.com.cn",
+        "nowcoder.com",
+        "nowcoder.net",
+        "nowcoder.org",
+        "leetcode.cn",
+        "leetcode-cn.com",
+        "mokahr.com",
+        "italent.cn",
+        "beisen.com",
+        "liepin.com",
+        "shixiseng.com",
+        "zhaopin.com",
+        "51job.com",
+        "lagou.com",
+        "iguokao.com",
+        "iguokao.com.cn",
+        "csdn.net",
+        "csdnimg.cn",
+        "cnblogs.com",
+        "chsi.com.cn",
+        "12306.cn",
+        "gov.cn",
+        "douyin.com",
+        "amemv.com",
+        "zijieapi.com",
+        "douyincdn.com",
+        "douyinpic.com",
+        "douyinstatic.com",
+        "douyinvod.com",
+        "iesdouyin.com",
+        "jiyunhudong.com",
+        "bytefcdnrd.com",
+        "zijiecdn.com",
+        "bytedance.com",
+        "byteimg.com",
+        "snssdk.com"
+      ]
+    }
+  ]
+}
