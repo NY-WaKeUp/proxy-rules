@@ -47,6 +47,32 @@ bytedance.com
 byteimg.com
 snssdk.com
 
+# Doubao & Feishu / Lark
+doubao.com
+doubaocdn.com
+feishu.cn
+feishu.net
+feishucdn.com
+larkoffice.com
+larksuite.com
+larksuitecdn.com
+coze.cn
+bytednsdoc.com
+bytedns3.com
+bytedanceapi.com
+bytedancevod.com
+bytelb.net
+bytescm.com
+bytetcc.com
+bytevcloud.com
+byte008.com
+ibytedapm.com
+volces.com
+volccdn.com
+volceapplog.com
+volcvideo.com
+volcengine.com
+
 # Academic publishers & institutional databases (campus IP authentication)
 # Note: arXiv, Google Scholar, OpenReview, Semantic Scholar stay on PROXY
 ieee.org
